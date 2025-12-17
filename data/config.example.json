@@ -1,0 +1,5 @@
+{
+  "char_root": "C:/Path/To/Chars",
+  "char_match_threshold": 0.8,
+  "vendor_title_re": ".*(VJ-RT1|WH-VJ1000).*"
+}

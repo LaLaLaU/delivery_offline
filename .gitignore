@@ -1,0 +1,19 @@
+# Ignore runtime env, models, local db, and machine config
+
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/history.db
+data/config.json
+captures/
+ch_PP-OCRv4_*/
+_cls_dummy_infer/
+*.pdb
+*.obj
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
